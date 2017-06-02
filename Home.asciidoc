@@ -1,0 +1,3 @@
+../CDNsimbatch/batch.sh /home/user/Desktop/skrypty/bottles/
+user@cdnsim:~/Desktop/CDNsim/CDNsim/CDNsimstats$ 
+./stats.sh /home/user/Desktop/skrypty/bottles /home/user/Desktop/CDNsim/CDNsim/CDNsimstats/stats.py /home/user/Desktop/CDNsim/CDNsim/CDNsimstats/util.py
