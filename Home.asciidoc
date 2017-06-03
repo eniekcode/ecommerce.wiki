@@ -1,3 +1,59 @@
-../CDNsimbatch/batch.sh /home/user/Desktop/skrypty/bottles/
-user@cdnsim:~/Desktop/CDNsim/CDNsim/CDNsimstats$ 
-./stats.sh /home/user/Desktop/skrypty/bottles /home/user/Desktop/CDNsim/CDNsim/CDNsimstats/stats.py /home/user/Desktop/CDNsim/CDNsim/CDNsimstats/util.py
+Bottle: bottle6
+CLIENT SIDE MEASUREMENTS
+Completed requests: 51123
+Aborted requests: 245
+Retries: 35701
+Not enough outgoing connections: 0
+Mean response time: 13.9190132871
+SURROGATE SIDE MEASUREMENTS
+Hit ratio percentage: 40.137132619
+Byte hit ratio percentage: 27.5752401998
+Not enough outgoing connections: 3868
+Not enough incoming connections: 11071
+Failed pulls: 29728
+ORIGIN SIDE MEASUREMENTS
+Not enough incoming connections: 21007
+SURROGATE SERVERS UTILITIES
+Active surrogate servers: 6
+Mean surrogate servers utility 0.761565422509py
+
+
+
+
+Bottle: bottle8
+CLIENT SIDE MEASUREMENTS
+Completed requests: 15224
+Aborted requests: 0
+Retries: 1328
+Not enough outgoing connections: 0
+Mean response time: 3.33116268123
+SURROGATE SIDE MEASUREMENTS
+Hit ratio percentage: 48.157322378
+Byte hit ratio percentage: 32.5155900697
+Not enough outgoing connections: 0
+Not enough incoming connections: 0
+Failed pulls: 1328
+ORIGIN SIDE MEASUREMENTS
+Not enough incoming connections: 1328
+SURROGATE SERVERS UTILITIES
+Active surrogate servers: 7
+Mean surrogate servers utility 0.73686639559
+
+Bottle: bottle9
+CLIENT SIDE MEASUREMENTS
+Completed requests: 8228
+Aborted requests: 0
+Retries: 0
+Not enough outgoing connections: 0
+Mean response time: 1.45765047338
+SURROGATE SIDE MEASUREMENTS
+Hit ratio percentage: 50.8142926592
+Byte hit ratio percentage: 36.4036939962
+Not enough outgoing connections: 0
+Not enough incoming connections: 0
+Failed pulls: 0
+ORIGIN SIDE MEASUREMENTS
+Not enough incoming connections: 0
+SURROGATE SERVERS UTILITIES
+Active surrogate servers: 6
+Mean surrogate servers utility 0.73919574008
